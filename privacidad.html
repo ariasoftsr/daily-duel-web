@@ -33,24 +33,26 @@ trata la aplicación, para qué y qué derechos tienes. Escribimos «nosotros» 
 <table>
 <tr><th>Dato</th><th>Para qué</th></tr>
 <tr><td>Correo electrónico y contraseña (la contraseña se guarda cifrada; nunca la vemos)</td><td>Crear tu cuenta, iniciar sesión y recuperar el acceso.</td></tr>
-<tr><td>Nombre de usuario y avatar</td><td>Que tus amigos te reconozcan en los grupos y rankings.</td></tr>
+<tr><td>Nombre de usuario</td><td>Que tus amigos te reconozcan en los grupos y rankings.</td></tr>
+<tr><td>Si entras con Google: correo, nombre, foto de perfil e identificador de tu cuenta de Google</td><td>Crear tu cuenta, iniciar sesión y proponerte un nombre de usuario. La foto se recibe con el resto de datos, pero la aplicación no la muestra.</td></tr>
 <tr><td>Grupos a los que perteneces y su configuración (nombre, hora de cambio de reto, zona horaria)</td><td>Mostrar los grupos, sus miembros y calcular el reto diario de cada uno.</td></tr>
 <tr><td>Partidas: juego, marca, puntos, duración, fecha y racha</td><td>Rankings, estadísticas, límite de partidas al día y detección de marcas imposibles (trampas).</td></tr>
 <tr><td>Compras de «partida extra» (identificador de compra, sin datos de tu tarjeta)</td><td>Dar la partida extra al grupo. El pago lo gestiona Google Play.</td></tr>
-<tr><td>Identificador de publicidad y datos técnicos del dispositivo</td><td>Mostrar anuncios opcionales con recompensa (Google AdMob).</td></tr>
+<tr><td>Identificador de publicidad, dirección IP (de la que se deduce una ubicación aproximada), interacción con los anuncios y datos técnicos y de diagnóstico</td><td>Mostrar y medir anuncios opcionales con recompensa, y evitar el fraude (Google AdMob).</td></tr>
 </table>
-<p>No pedimos tu ubicación, contactos, fotos, micrófono ni cámara.</p>
+<p>No pedimos permiso para acceder a tu ubicación exacta, contactos, fotos, micrófono ni cámara.</p>
 
 <h2>2. Anuncios</h2>
 <p>La aplicación ofrece un vídeo opcional con recompensa (para ganar una partida extra) mediante <strong>Google AdMob</strong>.
 AdMob puede usar el identificador de publicidad de tu dispositivo para mostrar anuncios. En el Espacio Económico Europeo te
-pedimos tu consentimiento antes de personalizar anuncios y puedes cambiarlo cuando quieras. También puedes restablecer o
+pedimos tu consentimiento antes de cargar anuncios y, cuando corresponda, puedes cambiarlo en <em>Perfil → Privacidad de los anuncios</em>. También puedes restablecer o
 desactivar el identificador de publicidad en los ajustes de Android. Más información:
 <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
 
 <h2>3. Servicios que intervienen</h2>
 <ul>
 <li><strong>Supabase</strong>: alojamiento de la cuenta y de la base de datos.</li>
+<li><strong>Google</strong>: inicio de sesión, si eliges entrar con tu cuenta de Google.</li>
 <li><strong>Google AdMob</strong>: anuncios con recompensa.</li>
 <li><strong>Google Play y RevenueCat</strong>: gestión y verificación de las compras.</li>
 </ul>
